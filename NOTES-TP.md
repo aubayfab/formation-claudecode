@@ -163,9 +163,9 @@ Problèmes rencontrés :
 
 # TP N°11 – Des compétences spécifiques
 
-> Après le LLM, puis après le script, combien de textes restent sous 4,5:1 ? Le LLM et le script ont-ils respecté les couleurs ou les ont-ils dénaturées (écart ΔE) ?
+> Combien de textes restent sous 4,5:1 après le LLM, puis après le script ? Les couleurs sont-elles respectées ou dénaturées (écart ΔE) ?
 
-> Claude a-t-il invoqué votre skill de lui-même ? Qu’avez-vous gagné avec la skill par rapport à la partie 1 ? Quelles actions avez-vous dû autoriser ?
+> Claude a-t-il invoqué votre skill de lui-même ? Qu’avez-vous gagné par rapport à la partie 1 ? Quelles actions avez-vous dû autoriser ?
 
 > Copiez ici votre SKILL.md :
 
